@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Cyber Runner</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>CYBER RUNNER</h1>
+
+    <div class="game-layout">
+
+        <!-- LEFT PANEL -->
+        <div class="side-panel">
+
+            <h2>HIGH SCORE</h2>
+
+            <p id="highScoreText">0</p>
+
+            <h2>SPEED</h2>
+
+            <p id="speedText">0</p>
+
+            <h2>REVIVES</h2>
+
+            <p id="reviveText">5</p>
+
+        </div>
+
+
+        <!-- GAME -->
+        <div style="position: relative;">
+
+            <canvas
+                id="gameCanvas"
+                width="1000"
+                height="500">
+            </canvas>
+
+        <div id="countdown"></div>
+
+    </div>
+
+        <!-- RIGHT PANEL -->
+        <div class="side-panel">
+
+            <h2>NOW PLAYING</h2>
+
+            <p id="musicText">None</p>
+
+            <h2>STATE</h2>
+
+            <p id="stateText">MENU</p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
